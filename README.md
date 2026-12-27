@@ -3,6 +3,8 @@
 Scheduled CSI `VolumeSnapshot`s with **tiered retention**, as a single Kubernetes
 **CronJob** — no operator, no CRD, no resident pod, no cluster-wide RBAC.
 
+[Tiered Snapshots · Project overview (cola16)](https://dev.cola16.app/#snapshots)
+
 ```
 level 1   every INTERVAL            ─ keep all        (e.g. every 4h for 7 days)
 level 2   after 7d, keep 1 of 3     ─ 1 per 12h       (until 30 days)
